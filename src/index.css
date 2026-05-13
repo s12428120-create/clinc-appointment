@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  direction: rtl;
+  font-family: 'Segoe UI', 'Tahoma', 'Arial', 'Noto Sans Arabic', -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-align: right;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
